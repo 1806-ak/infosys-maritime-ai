@@ -74,35 +74,29 @@ The following screenshots show the Docker deployment, agent health, Copilot teac
 
 # Milestone 4 - Screenshots
 
+# Milestone 4 - Project Screenshots
+
 ## 1. Docker Status
 
-![Docker Status](./Docker%20status.png)
-
-[View full screenshot](./Docker%20status.png)
+![Docker Status](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%204/Screenshot/Docker%20status.png)
 
 ---
 
 ## 2. Agent Health
 
-![Agent Health](./Agent%20Health.png)
-
-[View full screenshot](./Agent%20Health.png)
+![Agent Health](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%204/Screenshot/Agent%20Health.png)
 
 ---
 
 ## 3. Teach Copilot
 
-![Teach Copilot](./Teach%20copilot.png)
-
-[View full screenshot](./Teach%20copilot.png)
+![Teach Copilot](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%204/Screenshot/Teach%20copilot.png)
 
 ---
 
 ## 4. AI Copilot
 
-![AI Copilot](./Copilot%20AI.png)
-
-[View full screenshot](./Copilot%20AI.png)
+![AI Copilot](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%204/Screenshot/Copilot%20AI.png)
 
 ## Milestone 4 completion evidence
 
