@@ -72,29 +72,37 @@ The standard Compose file sets the application to the lightweight CPU-safe confi
 
 The following screenshots show the Docker deployment, agent health, Copilot teaching workflow and Copilot responses. Select an image or its **View full screenshot** link to open the full-size evidence.
 
-### 1. Docker status
+# Milestone 4 - Screenshots
 
-![Docker status](screenshots/Docker%20status.png)
+## 1. Docker Status
 
-[View full screenshot — Docker status](screenshots/Docker%20status.png)
+![Docker Status](./Docker%20status.png)
 
-### 2. Agent health
+[View full screenshot](./Docker%20status.png)
 
-![Agent health](screenshots/Agent%20Health.png)
+---
 
-[View full screenshot — Agent Health](screenshots/Agent%20Health.png)
+## 2. Agent Health
 
-### 3. Teach Copilot
+![Agent Health](./Agent%20Health.png)
 
-![Teach Copilot](screenshots/Teach%20copilot.png)
+[View full screenshot](./Agent%20Health.png)
 
-[View full screenshot — Teach Copilot](screenshots/Teach%20copilot.png)
+---
 
-### 4. AI Copilot
+## 3. Teach Copilot
 
-![AI Copilot](screenshots/Copilot%20AI.png)
+![Teach Copilot](./Teach%20copilot.png)
 
-[View full screenshot — Copilot AI](screenshots/Copilot%20AI.png)
+[View full screenshot](./Teach%20copilot.png)
+
+---
+
+## 4. AI Copilot
+
+![AI Copilot](./Copilot%20AI.png)
+
+[View full screenshot](./Copilot%20AI.png)
 
 ## Milestone 4 completion evidence
 
