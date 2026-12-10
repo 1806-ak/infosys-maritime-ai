@@ -1,0 +1,7 @@
+# Optional overlay for a native Linux host with NVIDIA Container Toolkit.
+# Do NOT use this file for the current VirtualBox guest unless CUDA is visible inside Ubuntu.
+services:
+  freightquote:
+    gpus: all
+    environment:
+      ENABLE_CPU_LLM: "0"

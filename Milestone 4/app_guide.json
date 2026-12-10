@@ -1,0 +1,100 @@
+{
+  "route": {
+    "normal": "In this app, the route specialist plans a sea route between the origin and destination ports. It estimates distance and travel time, assesses port congestion, and ranks carrier options. The weather specialist then checks the proposed route. If the configured high-weather-risk conditions are met, the quote workflow can try an alternative avoiding Suez and the Red Sea. [1]\n\nThe sea-path calculation uses Dijkstra’s shortest-path algorithm on a water-navigation graph. It is not a language model guessing a route. [2]",
+    "brief": "Think of it as a sea-trip planner: choose two ports, find a path through water, estimate the journey, compare carriers, then check weather. If the workflow’s weather conditions call for it, it tries an alternative route. [1][2]",
+    "detailed": "Here is how the route AI actually works in this version:\n\n1. Read the origin and destination ports from the quote request. [1]\n2. Find sea-route options. The navigation code searches a water graph with Dijkstra’s algorithm, reconstructs the path, and calculates nautical distance. Blocked passages and configured storm exclusions can constrain the graph. [2]\n3. Take the first route option. Estimate travel time from distance using the code’s assumed 14-knot speed, then add half of each endpoint’s dwell value. This is an estimate, not a guaranteed arrival time. [1]\n4. Predict a congestion category using a Random Forest classifier and rank carriers using rating, on-time percentage, cost index and risk level. This does not prove a globally cheapest route. [1]\n5. Check weather along the proposed route. The quote workflow permits one conditional re-plan when high weather risk, an alternative route and the other re-plan checks apply; it then checks weather again. [1]\n6. Continue to pricing, customs and margin calculations. Operational action remains subject to the configured approval policy. [1]\n\nThe language model explains these results. It does not itself calculate the sea path or set the price.",
+    "sources": [
+      {
+        "title": "domain_freight.py: route_agent, weather_agent, _compute, DEFAULT_POLICY",
+        "origin": "Bundled reference implementation",
+        "kind": "code",
+        "number": 1
+      },
+      {
+        "title": "seanav.py: Sea.route and route options",
+        "origin": "Bundled reference implementation",
+        "kind": "code",
+        "number": 2
+      }
+    ],
+    "hashes": {
+      "domain_freight.py": "d8121f022a521709687122651123710e57074023d9baa5f4a33151a2564bb3ee",
+      "seanav.py": "4173dcbacbebcaab6a5908c2d0b6530427cbd381b5da1afa43778c6af11af95a"
+    }
+  },
+  "features": {
+    "normal": "The implemented feature areas are: operations and record views; sea-route planning; quote generation; carrier comparison; weather monitoring; margin analysis; customs and documents; approval workflows; agent simulators and digital twin; data feeds; reports; notifications; profiles and access controls; and Admin tools. The Copilot adds data questions, knowledge-base answers, teaching and general conversation. Availability depends on your role and configuration. [1][2][3]\n\nAsk for more detail to see what each area does.",
+    "brief": "The app helps you plan a shipment, estimate its quote, check weather and customs risks, compare carriers, and review approvals. It also has dashboards, simulations, reports, data tools, and this Copilot. What you can open or change depends on your role. [1][2][3]",
+    "detailed": "Here is the feature map supported by this version’s reference code. Your role controls which screens and actions you can use.\n\n• Operations: fleet and shipment views, maps, risk information and record details. [1]\n• Route planning: sea paths, distance and transit estimates, route alternatives and congestion information. [1]\n• Quotes: enter shipment requirements and run the route, weather, pricing, customs, margin, document and alert specialist pipeline. [1][3]\n• Carriers: compare carrier records and operational performance. [1]\n• Weather: inspect weather layers, risk and operational effects. Data provenance depends on the configured feed. [1][3]\n• Margin: inspect quote economics and margin-related information. [1]\n• Customs and documents: check required and missing customs documents; the quote pipeline generates Bill of Lading and Packing List PDFs. [1][3]\n• Agents and approvals: watchers report route, weather, customs, quote and anomaly issues; proposed actions follow autonomy and approval settings. [3]\n• Simulators and digital twin: explore scenario outcomes through the existing simulator and comparison views. [2]\n• Data feeds: upload and manage supported data inputs through the existing feed screens. [2]\n• Reports and notifications: use report/export screens and the application’s notifications view. This is not a promise of every email, SMS or mobile-push channel. [2]\n• Profile and access: profile screens and role-based permissions. [2][3]\n• Administration: runtime and model status, users/access, audit, decisions, data governance, system checks, Copilot insights and Teach Copilot. [2]\n• Copilot: supported SQL questions, document retrieval, source display, taught answers, chat history, language support when the relevant models are ready, and general explanations. Mira also provides conversational follow-ups and reviewed teaching suggestions. [2][4]\n\nI cannot verify payment integration, carrier reviews/ratings, driver-licence onboarding or universal third-party integrations from this feature map. General descriptions of other freight apps are not evidence that those features exist here.",
+    "sources": [
+      {
+        "title": "views_freight.py: ops, detail, route, quotes, carriers, weather, margin, customs",
+        "origin": "Bundled reference views",
+        "kind": "code",
+        "number": 1
+      },
+      {
+        "title": "views_misc.py: simulator, twin, feeds, admin, copilot, reports, profile, notifications",
+        "origin": "Bundled reference views",
+        "kind": "code",
+        "number": 2
+      },
+      {
+        "title": "domain_freight.py and live_rbac.py: specialists, policies and capabilities",
+        "origin": "Bundled reference implementation",
+        "kind": "code",
+        "number": 3
+      },
+      {
+        "title": "member2_dialogue.py and copilot_plus.py",
+        "origin": "Member 2 Copilot additions",
+        "kind": "code",
+        "number": 4
+      }
+    ],
+    "hashes": {
+      "views_freight.py": "11b3c383b05a54d1814a0d840712fa82ee12f6912a698846277f10c7c1c1f4ad",
+      "views_misc.py": "48e66a49a202a5f923fd85f91ff91158ff05342fd566223b91fb280516be3bca",
+      "domain_freight.py": "d8121f022a521709687122651123710e57074023d9baa5f4a33151a2564bb3ee",
+      "live_rbac.py": "bc4361179e1831ab87337ccde686155ae14c5f897c4c411710d6297dd50b91f2"
+    }
+  },
+  "capabilities": {
+    "normal": "I’m Mira, your FreightQuote AI copilot. I can:\n\n• Explain this app and its route, quote, weather, customs and approval workflows using supported project information.\n• Answer supported questions about authorized business records and show the query or sources.\n• Look up relevant knowledge-base passages and approved taught answers.\n• Follow our current topic, make an explanation shorter, and show where an answer came from.\n• Chat, explain general concepts, and help write text when the selected language model is ready. Basic greetings and this capability explanation do not need that model.\n• Ask for missing details or say “I do not know” when I lack evidence.\n\nI cannot bypass permissions, invent project features, or browse the web through this chat. General model answers are not verified project facts. [1]",
+    "brief": "I can explain the app, check supported data and documents, show sources, and follow up on our conversation. With the language model ready, I can also help with general explanations and writing. If I don’t have evidence, I’ll say so. [1]",
+    "sources": [
+      {
+        "title": "member2_dialogue.py, member2_persona.py, copilot_plus.py and member2_v4.py",
+        "origin": "Implemented Member 2 Copilot capabilities",
+        "kind": "code",
+        "number": 1
+      }
+    ],
+    "detailed": "I’m Mira, your FreightQuote AI copilot. I can:\n\n• Explain this app and its route, quote, weather, customs and approval workflows using supported project information.\n• Answer supported questions about authorized business records and show the query or sources.\n• Look up relevant knowledge-base passages and approved taught answers.\n• Follow our current topic, make an explanation shorter, and show where an answer came from.\n• Chat, explain general concepts, and help write text when the selected language model is ready. Basic greetings and this capability explanation do not need that model.\n• Ask for missing details or say “I do not know” when I lack evidence.\n\nI cannot bypass permissions, invent project features, or browse the web through this chat. General model answers are not verified project facts. [1]\n\nTry “tell me how route AI works”, “make it easier”, “show sources”, or “how many shipments are there?”. Use authorized application screens for operational changes.",
+    "hashes": {}
+  },
+  "workflow": {
+    "normal": "- Enter the customer, origin, destination, cargo, weight and customs inputs. The route and weather specialists assess the proposed sea journey and can conditionally re-plan. [1]\n- Pricing, customs and margin specialists compute quote economics and document/risk checks; the decision logic determines its status. [1]\n- The workflow stores the quote and shipment result, creates shipping documents, and proposes relevant alerts/actions. Required approvals follow configured policy; a proposed action is not proof it was executed. [1]",
+    "brief": "- Describe the shipment and check its route and weather. [1]\n- Calculate price and margin, then check customs requirements and risk. [1]\n- Save the result, generate documents, and follow the required approval workflow. [1]",
+    "sources": [
+      {
+        "number": 1,
+        "title": "domain_freight.py: _compute, _decide, run_quote, document_agent, alert_agent",
+        "origin": "Bundled reference source",
+        "kind": "code"
+      }
+    ],
+    "hashes": {
+      "domain_freight.py": "d8121f022a521709687122651123710e57074023d9baa5f4a33151a2564bb3ee"
+    },
+    "detailed": "- Enter the customer, origin, destination, cargo, weight and customs inputs. The route and weather specialists assess the proposed sea journey and can conditionally re-plan. [1]\n- Pricing, customs and margin specialists compute quote economics and document/risk checks; the decision logic determines its status. [1]\n- The workflow stores the quote and shipment result, creates shipping documents, and proposes relevant alerts/actions. Required approvals follow configured policy; a proposed action is not proof it was executed. [1]",
+    "alternate": "- Start with the shipment requirements; evaluate sea-route options and weather, including the conditional re-plan. [1]\n- Derive pricing and margin while checking customs documents and the decision rules. [1]\n- Record the outcome, produce shipping documents and route proposed actions through the configured approvals. [1]"
+  },
+  "customs_general": {
+    "normal": "Customs clearance is the process of checking goods and their documentation before customs permits the relevant movement. Common inputs include the commercial invoice, packing list, transport document and goods classification such as an HS code. Requirements, duties and restrictions depend on the jurisdiction and shipment. This is a general explanation, not a determination that a particular shipment is legally cleared.",
+    "brief": "Customs checks what the goods are, whether the documents are complete, and which duties or restrictions apply. Clearance requires the relevant authority’s decision; having a document does not by itself prove clearance.",
+    "sources": [],
+    "hashes": {},
+    "detailed": "Customs clearance is the process of checking goods and their documentation before customs permits the relevant movement. Common inputs include the commercial invoice, packing list, transport document and goods classification such as an HS code. Requirements, duties and restrictions depend on the jurisdiction and shipment. This is a general explanation, not a determination that a particular shipment is legally cleared."
+  }
+}

@@ -1,0 +1,21 @@
+services:
+  freightquote:
+    build: .
+    container_name: freightquote-milestone4
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      APP_KIND: Freight
+      ENABLE_CPU_LLM: "0"
+      COPILOT_GENERAL_PROVIDER: local
+      PERSIST_DIR: /app/data
+      DEMO_MODE: "1"
+    volumes:
+      - freightquote_data:/app/data
+    mem_limit: 2500m
+    cpus: 2.0
+    restart: unless-stopped
+volumes:
+  freightquote_data:

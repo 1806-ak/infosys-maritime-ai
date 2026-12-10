@@ -1,0 +1,162 @@
+[
+  {
+    "question": "What is Copilot Plus verified mode?",
+    "answer": "Verified mode uses supported taught answers, authorized database queries, and relevant quoted document passages. It asks for clarification or says I do not know when evidence is insufficient.",
+    "keywords": "verified mode evidence",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "What is Copilot Plus general mode?",
+    "answer": "General mode uses the available language model for broader explanations. Its output is labelled as unverified against project sources, and it has no live web access.",
+    "keywords": "general mode unverified",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How do I reset Copilot Plus context?",
+    "answer": "Use New conversation in Copilot Plus or send reset context. This clears the temporary context for that conversation, not the original application's saved chats.",
+    "keywords": "reset conversation context",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How long does Copilot Plus remember the conversation?",
+    "answer": "Copilot Plus keeps temporary context in server memory with a thirty-minute inactivity expiry and a bounded session count. A server restart clears that temporary context.",
+    "keywords": "memory expiry conversation",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Does Copilot Plus share conversation memory between users?",
+    "answer": "No. Temporary context is keyed by account, role, scope and conversation identifier. Changing accounts or conversations does not reuse another user's context.",
+    "keywords": "memory isolation users",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "What does the Copilot Plus source date mean?",
+    "answer": "A recorded source or teaching timestamp shows when that record was stored or updated. It does not prove the source is current, authoritative or applicable.",
+    "keywords": "source date freshness",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Does Copilot Plus have live web access?",
+    "answer": "No. This version does not browse the web. Current facts require an appropriate provided source or a supported live database query.",
+    "keywords": "live web access",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Can Copilot Plus execute operational changes?",
+    "answer": "Copilot Plus does not approve, delete, re-route or change operational records through chat. Use the original application's authorized action and approval screens.",
+    "keywords": "operational changes approval",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How do I ask Copilot Plus for a shorter answer?",
+    "answer": "Select Brief in the detail menu or follow an answer with shorter. For a taught answer, Brief returns the first sentence of the stored answer.",
+    "keywords": "shorter brief answer",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How do I request more detail in Copilot Plus?",
+    "answer": "Select Detailed or follow an answer with explain more. Verified mode can show more supporting passages and provenance; it does not invent missing detail.",
+    "keywords": "detailed explanation",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How do I inspect Copilot Plus sources?",
+    "answer": "Expand Sources under an answer, or follow up with show sources. SQL answers also offer an expandable database query.",
+    "keywords": "inspect sources query",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Can I ask several questions together in Copilot Plus?",
+    "answer": "Yes. Ask up to four clearly separated questions. Copilot Plus checks each part independently and reports partial success when some parts lack support.",
+    "keywords": "multiple questions partial",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Why does Copilot Plus ask for a shipment identifier?",
+    "answer": "An identifier prevents it from guessing which shipment you mean. Provide the requested SHP identifier before asking about that record.",
+    "keywords": "shipment identifier clarification",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "What does source unavailable mean in Copilot Plus?",
+    "answer": "It means a data or retrieval operation failed. That is different from finding no evidence. Retry or check the relevant service before concluding that no answer exists.",
+    "keywords": "source unavailable failure",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "What happens when translation fails in Copilot Plus?",
+    "answer": "The failure is disclosed and you are asked to use English or retry once NLLB is ready. A failed translation is not treated as a reliable English question.",
+    "keywords": "translation failure",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How are Copilot Plus corrections approved?",
+    "answer": "A signed-in user can submit a supported correction as a pending suggestion. Only an Admin can approve or reject it; approval teaches through the existing teaching function.",
+    "keywords": "corrections admin review",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "What happens if a taught answer changes during review?",
+    "answer": "Copilot Plus compares the current taught answer with the version captured when the draft was created. If it changed, approval is refused and a fresh draft is required.",
+    "keywords": "review stale conflict",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Where can an Admin inspect teaching changes?",
+    "answer": "The Copilot Plus Admin panel includes teaching history showing before and after values for teaching changes made while the Plus extension is active.",
+    "keywords": "teaching history",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "Are Copilot Plus routing counts accuracy scores?",
+    "answer": "No. Routing counts show how requests were handled. Correctness must be measured separately against a reviewed test set.",
+    "keywords": "routing counts accuracy",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  },
+  {
+    "question": "How do I download my Copilot Plus conversation?",
+    "answer": "Use Download this conversation to save the displayed questions and responses as JSON. The browser holds this transcript for the current page session.",
+    "keywords": "download conversation json",
+    "source": "Copilot Plus 2.0 implementation and user guide",
+    "when": "2026-11-14",
+    "by": "Copilot Plus documentation"
+  }
+]

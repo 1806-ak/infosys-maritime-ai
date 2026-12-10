@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.git
+runtime_data
+data
+*.db
+*.sqlite*
+.env
+.ipynb_checkpoints
+screenshots

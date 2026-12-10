@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+PyJWT
+pandas
+numpy
+scikit-learn
+vaderSentiment
+pdfplumber
+reportlab
+langgraph
+langdetect
+requests
+httpx
+matplotlib
+Pillow>=10,<13
