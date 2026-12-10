@@ -58,18 +58,29 @@ The individual Python modules contributed by team members are integrated into on
 
 ## Screenshots
 
-### Login Page
-![Login Page](screenshots/login.png)
+# Milestone 2 - Project Screenshots
 
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
+## 1. Login Page
 
-### AI Copilot
-![AI Copilot](screenshots/ai-copilot.png)
+![Login Page](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%202/Screenshot/login%20%281%29.png)
 
-### Role-Based Access Control
-![Role-Based Access](screenshots/rbac.png)
+---
 
+## 2. Admin Dashboard
+
+![Admin Dashboard](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%202/Screenshot/admin-dashboard.png)
+
+---
+
+## 3. AI Copilot
+
+![AI Copilot](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%202/Screenshot/ai-copilot.png)
+
+---
+
+## 4. Role-Based Access Control
+
+![Role-Based Access Control](https://raw.githubusercontent.com/1806-ak/infosys-maritime-ai/main/Milestone%202/Screenshot/rbac.png)
 ## Security
 
 - Never commit passwords, API keys, JWT secrets or database files.
