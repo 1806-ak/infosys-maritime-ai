@@ -422,6 +422,6 @@ to real-world maritime logistics challenges.
 
 **FreightQuote AI | Infosys Springboard**
 
-⭐ If you find this project useful, consider starring the repository.
+
 
 </div>
