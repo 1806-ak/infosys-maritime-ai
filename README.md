@@ -373,33 +373,6 @@ The demonstration covers the following modules:
 
 ---
 
-## 📸 Application Screenshots
-
-### Dashboard
-
-![Dashboard](Milestone4/Screenshots/dashboard.png)
-
-### Sea Route Optimization
-
-![Route Optimization](Milestone4/Screenshots/routes.png)
-
-### Freight Quotation
-
-![Freight Quotation](Milestone4/Screenshots/quotation.png)
-
-### Carrier Intelligence
-
-![Carrier Intelligence](Milestone4/Screenshots/carriers.png)
-
-### AI Copilot
-
-![AI Copilot](Milestone4/Screenshots/copilot.png)
-
-### Digital Twin Simulation
-
-![Digital Twin](Milestone4/Screenshots/simulation.png)
-
----
 
 ## 🔮 Future Enhancements
 
